@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Dawn's Legacy | SAILOR Footwear — College Street, Kolkata</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; -webkit-tap-highlight-color: transparent; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-stone-50 text-stone-900 min-h-screen flex flex-col">
+
+  <!-- Top Store Bar -->
+  <div class="bg-stone-900 text-stone-100 text-xs py-2 px-4 flex items-center justify-between">
+    <span class="truncate">📍 College Street, Kolkata • Wholesale &amp; Retail</span>
+    <a id="topPhoneLink" href="tel:+919830000000" class="font-semibold text-amber-400 shrink-0 ml-2">📞 +91 98300 00000</a>
+  </div>
+
+  <!-- Main Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+      <!-- Brand Logos -->
+      <button onclick="switchTab('home')" class="flex items-center gap-2.5 text-left min-w-0">
+        <div id="dawnsLogoBox" class="w-10 h-10 rounded-xl bg-stone-900 text-amber-400 flex items-center justify-center font-extrabold text-sm shrink-0 overflow-hidden border border-stone-200">
+          DL
+        </div>
+        <div class="min-w-0">
+          <div class="font-extrabold text-base sm:text-lg tracking-tight leading-none text-stone-900 truncate">DAWN'S LEGACY</div>
+          <div class="flex items-center gap-1.5 mt-1">
+            <span id="sailorLogoMini" class="inline-flex items-center justify-center w-4 h-4 rounded bg-sky-600 text-white text-[9px] font-bold overflow-hidden">S</span>
+            <span class="text-[11px] font-semibold text-sky-700 tracking-wide uppercase">SAILOR Eva Comfort</span>
+          </div>
+        </div>
+      </button>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button onclick="openCart()" class="relative bg-stone-900 text-white px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 active:scale-95 transition">
+          <span>🛍️ Bag</span>
+          <span id="cartCount" class="bg-amber-400 text-stone-950 px-1.5 py-0.5 rounded-full text-[11px] font-extrabold">0</span>
+        </button>
+        <button onclick="openAdminGate()" class="border border-stone-300 bg-stone-100 hover:bg-stone-200 text-stone-800 px-3 py-2 rounded-xl text-xs font-bold active:scale-95 transition">
+          Admin
+        </button>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <nav class="max-w-6xl mx-auto px-4 pb-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar text-xs font-bold">
+      <button data-tab="home" onclick="switchTab('home')" class="nav-btn px-3.5 py-1.5 rounded-full bg-stone-900 text-white shrink-0">Home</button>
+      <button data-tab="shop" onclick="switchTab('shop')" class="nav-btn px-3.5 py-1.5 rounded-full bg-stone-100 text-stone-700 shrink-0">Shop Catalog</button>
+      <button data-tab="upcoming" onclick="switchTab('upcoming')" class="nav-btn px-3.5 py-1.5 rounded-full bg-stone-100 text-stone-700 shrink-0">Upcoming</button>
+      <button data-tab="offers" onclick="switchTab('offers')" class="nav-btn px-3.5 py-1.5 rounded-full bg-stone-100 text-stone-700 shrink-0">Offers</button>
+      <button data-tab="sizechart" onclick="switchTab('sizechart')" class="nav-btn px-3.5 py-1.5 rounded-full bg-stone-100 text-stone-700 shrink-0">Size Chart</button>
+      <button data-tab="track" onclick="switchTab('track')" class="nav-btn px-3.5 py-1.5 rounded-full bg-stone-100 text-stone-700 shrink-0">Track Order</button>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-5">
+
+    <!-- HOME TAB -->
+    <section id="tab-home" class="tab-view space-y-6">
+      <div class="rounded-3xl bg-gradient-to-br from-stone-900 via-stone-800 to-amber-950 text-white p-6 sm:p-10 shadow-lg relative overflow-hidden">
+        <div class="max-w-xl space-y-3 relative z-10">
+          <span class="inline-block bg-amber-400/20 text-amber-300 border border-amber-400/30 text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+            Kolkata's Trusted Footwear House
+          </span>
+          <h1 class="text-2xl sm:text-4xl font-extrabold leading-tight">
+            Built for Everyday Strides. Crafted by <span class="text-amber-400">Dawn's Legacy</span>.
+          </h1>
+          <p class="text-stone-300 text-xs sm:text-sm leading-relaxed">
+            Explore durable daily wear, ultra-light <strong class="text-sky-300">SAILOR Eva Comfort</strong> footwear, and classic styles direct from College Street, Kolkata.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-2.5">
+            <button onclick="switchTab('shop')" class="bg-amber-400 hover:bg-amber-300 text-stone-950 font-extrabold text-xs sm:text-sm px-5 py-3 rounded-xl shadow active:scale-95 transition">
+              Explore Footwear →
+            </button>
+            <button onclick="switchTab('track')" class="bg-white/10 hover:bg-white/20 text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-xl border border-white/15">
+              Track Your Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Brand Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div onclick="filterByBrand('Dawn\'s Legacy')" class="cursor-pointer bg-white p-5 rounded-2xl border border-stone-200 shadow-sm hover:border-stone-400 transition flex items-center gap-4">
+          <div id="homeDawnsLogo" class="w-14 h-14 rounded-2xl bg-stone-900 text-amber-400 font-extrabold text-lg flex items-center justify-center shrink-0 overflow-hidden">DL</div>
+          <div>
+            <h2 class="font-extrabold text-base text-stone-900">Dawn's Legacy Signature</h2>
+            <p class="text-xs text-stone-500 mt-0.5">Classic sandals, formal &amp; rugged outdoor footwear built for longevity.</p>
+            <span class="inline-block text-xs font-bold text-amber-700 mt-2">Browse Collection →</span>
+          </div>
+        </div>
+
+        <div onclick="filterByBrand('SAILOR')" class="cursor-pointer bg-white p-5 rounded-2xl border border-sky-200 shadow-sm hover:border-sky-400 transition flex items-center gap-4">
+          <div id="homeSailorLogo" class="w-14 h-14 rounded-2xl bg-sky-600 text-white font-extrabold text-lg flex items-center justify-center shrink-0 overflow-hidden">SAILOR</div>
+          <div>
+            <h2 class="font-extrabold text-base text-sky-950">SAILOR Eva Comfort</h2>
+            <p class="text-xs text-stone-500 mt-0.5">Featherlight, water-resistant cushioned EVA clogs, slides &amp; daily slippers.</p>
+            <span class="inline-block text-xs font-bold text-sky-700 mt-2">Browse SAILOR →</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Products -->
+      <div>
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="text-lg font-extrabold text-stone-900">Featured Footwear</h2>
+          <button onclick="switchTab('shop')" class="text-xs font-bold text-amber-700">View All →</button>
+        </div>
+        <div id="featuredGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+
+      <!-- Store Location Card -->
+      <div class="bg-white rounded-2xl border border-stone-200 p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Flagship Showroom &amp; Office</span>
+          <h3 class="text-base font-extrabold text-stone-900 mt-0.5">Dawn's Legacy Footwear</h3>
+          <p id="storeAddressText" class="text-xs text-stone-600 mt-1">College Street, Kolkata, West Bengal 700073</p>
+        </div>
+        <div class="flex gap-2">
+          <a id="callStoreBtn" href="tel:+919830000000" class="px-4 py-2.5 rounded-xl bg-stone-900 text-white text-xs font-bold">Call Store</a>
+          <a id="waStoreBtn" href="https://wa.me/919830000000" target="_blank" class="px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOP TAB -->
+    <section id="tab-shop" class="tab-view hidden space-y-4">
+      <div class="bg-white p-4 rounded-2xl border border-stone-200 space-y-3">
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <input id="searchInput" oninput="renderShop()" type="text" placeholder="Search shoes, SAILOR slides, sandals..." class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-xs focus:outline-none focus:border-stone-900" />
+          <select id="brandFilter" onchange="renderShop()" class="px-3.5 py-2.5 rounded-xl border border-stone-300 text-xs font-semibold bg-white">
+            <option value="ALL">All Brands</option>
+            <option value="Dawn's Legacy">Dawn's Legacy</option>
+            <option value="SAILOR">SAILOR Eva Comfort</option>
+          </select>
+          <select id="catFilter" onchange="renderShop()" class="px-3.5 py-2.5 rounded-xl border border-stone-300 text-xs font-semibold bg-white">
+            <option value="ALL">All Categories</option>
+            <option value="Sandals & Slippers">Sandals &amp; Slippers</option>
+            <option value="EVA Clogs & Slides">EVA Clogs &amp; Slides</option>
+            <option value="Casual Shoes">Casual Shoes</option>
+            <option value="Formal & Ethnic">Formal &amp; Ethnic</option>
+          </select>
+        </div>
+      </div>
+      <div id="shopGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- UPCOMING TAB -->
+    <section id="tab-upcoming" class="tab-view hidden space-y-4">
+      <div class="bg-sky-950 text-white p-5 rounded-2xl">
+        <h2 class="text-lg font-extrabold">Upcoming Releases</h2>
+        <p class="text-xs text-sky-200 mt-1">Preview next-season Dawn's Legacy &amp; SAILOR Eva Comfort drops arriving soon at College Street.</p>
+      </div>
+      <div id="upcomingGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- OFFERS TAB -->
+    <section id="tab-offers" class="tab-view hidden space-y-4">
+      <h2 class="text-lg font-extrabold text-stone-900">Active Offers &amp; Promo Codes</h2>
+      <div id="offersGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- SIZE CHART TAB -->
+    <section id="tab-sizechart" class="tab-view hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-stone-200 p-5">
+        <h2 class="text-lg font-extrabold text-stone-900">UK / India Footwear Size Guide</h2>
+        <p class="text-xs text-stone-500 mt-1">Measure your foot length from heel to longest toe in centimeters for the best fit.</p>
+        <div class="overflow-x-auto mt-4">
+          <table class="w-full text-xs text-left border-collapse">
+            <thead>
+              <tr class="bg-stone-900 text-white">
+                <th class="p-3 rounded-tl-xl">UK / India Size</th>
+                <th class="p-3">EU Size</th>
+                <th class="p-3">Foot Length (cm)</th>
+                <th class="p-3 rounded-tr-xl">Foot Length (in)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-stone-200 font-medium">
+              <tr><td class="p-3 font-bold">UK 6</td><td class="p-3">40</td><td class="p-3">24.6 cm</td><td class="p-3">9.7"</td></tr>
+              <tr><td class="p-3 font-bold">UK 7</td><td class="p-3">41</td><td class="p-3">25.4 cm</td><td class="p-3">10.0"</td></tr>
+              <tr><td class="p-3 font-bold">UK 8</td><td class="p-3">42</td><td class="p-3">26.2 cm</td><td class="p-3">10.3"</td></tr>
+              <tr><td class="p-3 font-bold">UK 9</td><td class="p-3">43</td><td class="p-3">27.1 cm</td><td class="p-3">10.7"</td></tr>
+              <tr><td class="p-3 font-bold">UK 10</td><td class="p-3">44</td><td class="p-3">27.9 cm</td><td class="p-3">11.0"</td></tr>
+              <tr><td class="p-3 font-bold">UK 11</td><td class="p-3">45</td><td class="p-3">28.8 cm</td><td class="p-3">11.3"</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRACK ORDER TAB -->
+    <section id="tab-track" class="tab-view hidden max-w-lg mx-auto space-y-4">
+      <div class="bg-white p-5 rounded-2xl border border-stone-200 space-y-3">
+        <h2 class="text-lg font-extrabold text-stone-900">Track Your Order</h2>
+        <p class="text-xs text-stone-500">Enter your Order ID (e.g., <span class="font-mono font-bold">DL-1024</span>) or registered mobile number.</p>
+        <div class="flex gap-2">
+          <input id="trackInput" type="text" placeholder="Order ID or 10-digit Mobile" class="flex-1 px-3.5 py-2.5 rounded-xl border border-stone-300 text-xs" />
+          <button onclick="trackOrder()" class="bg-stone-900 text-white px-4 py-2.5 rounded-xl text-xs font-bold">Track</button>
+        </div>
+      </div>
+      <div id="trackResult" class="space-y-3"></div>
+    </section>
+  </main>
+
+  <!-- SHOPPING BAG DRAWER -->
+  <div id="cartDrawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="closeCart()" class="absolute inset-0 bg-black/50 backdrop-blur-xs"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl flex flex-col">
+      <div class="p-4 border-b border-stone-200 flex items-center justify-between">
+        <h3 class="font-extrabold text-base">Your Shopping Bag</h3>
+        <button onclick="closeCart()" class="w-8 h-8 rounded-full bg-stone-100 font-bold text-sm">✕</button>
+      </div>
+
+      <div id="cartItemsList" class="flex-1 overflow-y-auto p-4 space-y-3"></div>
+
+      <div id="cartFooter" class="p-4 border-t border-stone-200 bg-stone-50 space-y-3">
+        <!-- Promo input -->
+        <div class="flex gap-2">
+          <input id="promoInput" type="text" placeholder="Promo code (e.g. LEGACY10)" class="flex-1 px-3 py-2 rounded-xl border border-stone-300 text-xs uppercase bg-white" />
+          <button onclick="applyPromo()" class="px-3.5 py-2 rounded-xl bg-stone-800 text-white text-xs font-bold">Apply</button>
+        </div>
+        <div id="promoMsg" class="text-[11px] font-semibold text-emerald-700 hidden"></div>
+
+        <!-- Totals -->
+        <div class="text-xs space-y-1">
+          <div class="flex justify-between text-stone-600"><span>Subtotal</span><span id="bagSubtotal">₹0</span></div>
+          <div class="flex justify-between text-emerald-700"><span>Discount</span><span id="bagDiscount">-₹0</span></div>
+          <div class="flex justify-between font-extrabold text-sm text-stone-900 pt-1 border-t border-stone-200"><span>Total Payable</span><span id="bagTotal">₹0</span></div>
+        </div>
+
+        <!-- Checkout Fields -->
+        <div class="space-y-2 pt-1">
+          <input id="custName" type="text" placeholder="Your Full Name *" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-xs bg-white" />
+          <input id="custPhone" type="tel" placeholder="Mobile / WhatsApp Number *" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-xs bg-white" />
+          <input id="custAddress" type="text" placeholder="Delivery Address / Area & Pincode *" class="w-full px-3 py-2 rounded-xl border border-stone-300 text-xs bg-white" />
+          <button onclick="placeOrder()" class="w-full py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-stone-950 font-extrabold text-xs shadow">
+            Confirm Order
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADMIN PASSWORD GATE -->
+  <div id="adminGateModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/60">
+    <div class="bg-white w-full max-w-xs rounded-2xl p-5 space-y-3 shadow-xl">
+      <div class="flex items-center justify-between">
+        <h3 class="font-extrabold text-base">Admin Console Access</h3>
+        <button onclick="closeAdminGate()" class="text-stone-500 font-bold">✕</button>
+      </div>
+      <p class="text-xs text-stone-500">Enter store admin password to manage products, logos, offers &amp; live orders.</p>
+      <input id="adminPassInput" type="password" placeholder="Enter password" onkeydown="if(event.key==='Enter') unlockAdmin()" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-xs" />
+      <button onclick="unlockAdmin()" class="w-full py-2.5 rounded-xl bg-stone-900 text-white font-bold text-xs">Unlock Admin</button>
+    </div>
+  </div>
+
+  <!-- ADMIN CONSOLE MODAL -->
+  <div id="adminModal" class="fixed inset-0 z-50 hidden bg-stone-100 flex flex-col">
+    <div class="bg-stone-900 text-white px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="font-extrabold text-sm">Dawn's Legacy Admin</span>
+        <span id="syncBadge" class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-bold">● Connecting...</span>
+      </div>
+      <button onclick="closeAdmin()" class="w-8 h-8 rounded-full bg-white/10 text-white font-bold text-sm">✕</button>
+    </div>
+
+    <!-- Admin Tabs -->
+    <div class="bg-white border-b border-stone-200 px-4 py-2 flex gap-2 overflow-x-auto no-scrollbar text-xs font-bold">
+      <button onclick="switchAdminTab('products')" data-atab="products" class="admin-tab-btn px-3 py-1.5 rounded-lg bg-stone-900 text-white shrink-0">Products</button>
+      <button onclick="switchAdminTab('orders')" data-atab="orders" class="admin-tab-btn px-3 py-1.5 rounded-lg bg-stone-100 text-stone-700 shrink-0">Orders (<span id="adminOrderBadge">0</span>)</button>
+      <button onclick="switchAdminTab('offers')" data-atab="offers" class="admin-tab-btn px-3 py-1.5 rounded-lg bg-stone-100 text-stone-700 shrink-0">Offers</button>
+      <button onclick="switchAdminTab('settings')" data-atab="settings" class="admin-tab-btn px-3 py-1.5 rounded-lg bg-stone-100 text-stone-700 shrink-0">Store Settings (Logo &amp; Mobile)</button>
+    </div>
+
+    <div class="flex-1 overflow-y-auto p-4 max-w-4xl w-full mx-auto space-y-5">
+
+      <!-- ADMIN: PRODUCTS -->
+      <div id="atab-products" class="admin-pane space-y-4">
+        <div class="bg-white p-4 rounded-2xl border border-stone-200 space-y-3">
+          <div class="flex items-center justify-between">
+            <h4 id="prodFormTitle" class="font-extrabold text-sm">Add New Footwear</h4>
+            <button id="cancelEditBtn" onclick="resetProductForm()" class="hidden text-xs font-bold text-rose-600">Cancel Edit</button>
+          </div>
+          <input type="hidden" id="editProdId" />
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+            <input id="pName" type="text" placeholder="Footwear Name (e.g. SAILOR Cloud Slide) *" class="px-3 py-2.5 rounded-xl border border-stone-300" />
+            <select id="pBrand" class="px-3 py-2.5 rounded-xl border border-stone-300 bg-white font-semibold">
+              <option value="Dawn's Legacy">Dawn's Legacy</option>
+              <option value="SAILOR">SAILOR</option>
+            </select>
+            <select id="pCategory" class="px-3 py-2.5 rounded-xl border border-stone-300 bg-white">
+              <option value="Sandals & Slippers">Sandals &amp; Slippers</option>
+              <option value="EVA Clogs & Slides">EVA Clogs &amp; Slides</option>
+              <option value="Casual Shoes">Casual Shoes</option>
+              <option value="Formal & Ethnic">Formal &amp; Ethnic</option>
+            </select>
+            <div class="grid grid-cols-2 gap-2">
+              <input id="pPrice" type="number" placeholder="Selling Price ₹ *" class="px-3 py-2.5 rounded-xl border border-stone-300" />
+              <input id="pMrp" type="number" placeholder="MRP ₹ (optional)" class="px-3 py-2.5 rounded-xl border border-stone-300" />
+            </div>
+          </div>
+
+          <!-- Individual Sizes Manager -->
+          <div class="space-y-1.5">
+            <label class="text-[11px] font-bold text-stone-600">Available Sizes (Add or remove individual sizes)</label>
+            <div id="sizeChips" class="flex flex-wrap gap-1.5"></div>
+            <div class="flex gap-2">
+              <input id="newSizeInput" type="text" placeholder="Add size (e.g. UK 11)" class="px-3 py-1.5 rounded-lg border border-stone-300 text-xs w-40" />
+              <button type="button" onclick="addSizeChip()" class="px-3 py-1.5 rounded-lg bg-stone-800 text-white text-xs font-bold">+ Add Size</button>
+            </div>
+          </div>
+
+          <!-- Individual Colors Manager -->
+          <div class="space-y-1.5">
+            <label class="text-[11px] font-bold text-stone-600">Available Colors (Add or remove individual colors)</label>
+            <div id="colorChips" class="flex flex-wrap gap-1.5"></div>
+            <div class="flex gap-2">
+              <input id="newColorInput" type="text" placeholder="Add color (e.g. Olive)" class="px-3 py-1.5 rounded-lg border border-stone-300 text-xs w-40" />
+              <button type="button" onclick="addColorChip()" class="px-3 py-1.5 rounded-lg bg-stone-800 text-white text-xs font-bold">+ Add Color</button>
+            </div>
+          </div>
+
+          <!-- Image Upload + Upcoming Toggle -->
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+            <label class="cursor-pointer px-3.5 py-2 rounded-xl bg-stone-100 border border-stone-300 text-xs font-bold hover:bg-stone-200">
+              📷 Upload Product Image
+              <input type="file" accept="image/*" onchange="handleProductImage(event)" class="hidden" />
+            </label>
+            <span id="pImgStatus" class="text-[11px] text-stone-500">No new image selected</span>
+            <label class="flex items-center gap-2 text-xs font-bold">
+              <input id="pUpcoming" type="checkbox" class="rounded" />
+              <span>Upcoming Release</span>
+            </label>
+          </div>
+
+          <button onclick="saveProduct()" class="w-full py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-stone-950 font-extrabold text-xs shadow">
+            Save Product to Cloud
+          </button>
+        </div>
+
+        <div id="adminProductList" class="space-y-2.5"></div>
+      </div>
+
+      <!-- ADMIN: ORDERS -->
+      <div id="atab-orders" class="admin-pane hidden space-y-3">
+        <div id="adminOrdersList" class="space-y-3"></div>
+      </div>
+
+      <!-- ADMIN: OFFERS -->
+      <div id="atab-offers" class="admin-pane hidden space-y-4">
+        <div class="bg-white p-4 rounded-2xl border border-stone-200 space-y-3">
+          <h4 class="font-extrabold text-sm">Create Promo Code</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+            <input id="oCode" type="text" placeholder="Code (e.g. FESTIVE15)" class="px-3 py-2.5 rounded-xl border border-stone-300 uppercase" />
+            <input id="oPercent" type="number" placeholder="Discount % (e.g. 15)" class="px-3 py-2.5 rounded-xl border border-stone-300" />
+            <input id="oDesc" type="text" placeholder="Description (e.g. Puja Special)" class="px-3 py-2.5 rounded-xl border border-stone-300" />
+          </div>
+          <button onclick="saveOffer()" class="px-4 py-2.5 rounded-xl bg-stone-900 text-white text-xs font-bold">Save Offer</button>
+        </div>
+        <div id="adminOffersList" class="space-y-2"></div>
+      </div>
+
+      <!-- ADMIN: STORE SETTINGS -->
+      <div id="atab-settings" class="admin-pane hidden space-y-4">
+        <div class="bg-white p-4 rounded-2xl border border-stone-200 space-y-4">
+          <h4 class="font-extrabold text-sm">Store Logos &amp; Contact Settings (Synced Live)</h4>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-3 rounded-xl border border-stone-200 space-y-2">
+              <div class="text-xs font-bold">Dawn's Legacy Logo</div>
+              <div id="previewDawnsLogo" class="w-16 h-16 rounded-xl bg-stone-900 text-amber-400 flex items-center justify-center font-extrabold overflow-hidden">DL</div>
+              <label class="inline-block cursor-pointer px-3 py-1.5 rounded-lg bg-stone-100 border border-stone-300 text-xs font-bold">
+                Upload Dawn's Logo
+                <input type="file" accept="image/*" onchange="handleLogoUpload(event, 'dawns')" class="hidden" />
+              </label>
+            </div>
+
+            <div class="p-3 rounded-xl border border-stone-200 space-y-2">
+              <div class="text-xs font-bold">SAILOR Subbrand Logo</div>
+              <div id="previewSailorLogo" class="w-16 h-16 rounded-xl bg-sky-600 text-white flex items-center justify-center font-extrabold text-xs overflow-hidden">SAILOR</div>
+              <label class="inline-block cursor-pointer px-3 py-1.5 rounded-lg bg-stone-100 border border-stone-300 text-xs font-bold">
+                Upload SAILOR Logo
+                <input type="file" accept="image/*" onchange="handleLogoUpload(event, 'sailor')" class="hidden" />
+              </label>
+            </div>
+          </div>
+
+          <div class="space-y-2 text-xs">
+            <label class="font-bold text-stone-700 block">Store Phone / WhatsApp Number (with country code, e.g. 919830000000)</label>
+            <input id="setPhone" type="tel" class="w-full px-3 py-2.5 rounded-xl border border-stone-300" />
+            <label class="font-bold text-stone-700 block pt-1">Store Address</label>
+            <input id="setAddress" type="text" class="w-full px-3 py-2.5 rounded-xl border border-stone-300" />
+          </div>
+
+          <button onclick="saveSettings()" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs shadow">
+            Save Store Settings to Cloud
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden bg-stone-900 text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-lg"></div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+    import { getFirestore, collection, doc, setDoc, deleteDoc, onSnapshot, getDoc } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyDQ9elgFfMSDLN6TRjetSWfCJ5vbM-SkeM",
+      authDomain: "dawns-legacy-1084f.firebaseapp.com",
+      projectId: "dawns-legacy-1084f",
+      storageBucket: "dawns-legacy-1084f.firebasestorage.app",
+      messagingSenderId: "585942594390",
+      appId: "1:585942594390:web:c2aa18d666e20f2d969cf7"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    const DEFAULT_PRODUCTS = [
+      { id: "p1", name: "SAILOR CloudWalk Eva Slide", brand: "SAILOR", category: "EVA Clogs & Slides", price: 349, mrp: 499, sizes: ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10"], colors: ["Navy", "Black", "Sky Blue"], upcoming: false, image: "" },
+      { id: "p2", name: "Dawn's Heritage Leather Sandal", brand: "Dawn's Legacy", category: "Sandals & Slippers", price: 699, mrp: 899, sizes: ["UK 7", "UK 8", "UK 9", "UK 10"], colors: ["Tan", "Dark Brown"], upcoming: false, image: "" },
+      { id: "p3", name: "SAILOR AeroGrip Clog", brand: "SAILOR", category: "EVA Clogs & Slides", price: 429, mrp: 599, sizes: ["UK 6", "UK 7", "UK 8", "UK 9"], colors: ["Charcoal", "Olive"], upcoming: false, image: "" },
+      { id: "p4", name: "Dawn's Kolkata Classic Loafer", brand: "Dawn's Legacy", category: "Formal & Ethnic", price: 899, mrp: 1199, sizes: ["UK 7", "UK 8", "UK 9", "UK 10"], colors: ["Black", "Oxblood"], upcoming: true, image: "" }
+    ];
+
+    const DEFAULT_OFFERS = [
+      { id: "o1", code: "LEGACY10", percent: 10, desc: "Flat 10% off on all Dawn's Legacy & SAILOR footwear" }
+    ];
+
+    let state = {
+      products: JSON.parse(localStorage.getItem("dl_products")) || DEFAULT_PRODUCTS,
+      offers: JSON.parse(localStorage.getItem("dl_offers")) || DEFAULT_OFFERS,
+      orders: JSON.parse(localStorage.getItem("dl_orders")) || [],
+      settings: JSON.parse(localStorage.getItem("dl_settings")) || {
+        phone: "919830000000",
+        address: "College Street, Kolkata, West Bengal 700073",
+        dawnsLogo: "",
+        sailorLogo: ""
+      },
+      cart: JSON.parse(localStorage.getItem("dl_cart")) || [],
+      appliedPromo: null,
+      tempSizes: ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10"],
+      tempColors: ["Black", "Brown"],
+      tempImage: ""
+    };
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.remove("hidden");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.add("hidden"), 2600);
+    }
+
+    // Canvas Image Compressor (keeps images lightweight for Firestore free tier)
+    function compressImage(file, maxW = 520, quality = 0.76, isPng = false) {
+      return new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const img = new Image();
+          img.onload = () => {
+            const scale = Math.min(1, maxW / img.width);
+            const canvas = document.createElement("canvas");
+            canvas.width = Math.round(img.width * scale);
+            canvas.height = Math.round(img.height * scale);
+            const ctx = canvas.getContext("2d");
+            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+            resolve(isPng ? canvas.toDataURL("image/png") : canvas.toDataURL("image/jpeg", quality));
+          };
+          img.src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // Initialize Real-time Firestore Sync
+    async function initFirestoreSync() {
+      const badge = document.getElementById("syncBadge");
+      try {
+        const settingsRef = doc(db, "settings", "main");
+        const snap = await getDoc(settingsRef);
+        if (!snap.exists()) {
+          await setDoc(settingsRef, { ...state.settings, initialized: true });
+          for (const p of DEFAULT_PRODUCTS) await setDoc(doc(db, "products", p.id), p);
+          for (const o of DEFAULT_OFFERS) await setDoc(doc(db, "offers", o.id), o);
+        }
+
+        onSnapshot(settingsRef, (docSnap) => {
+          if (docSnap.exists()) {
+            state.settings = { ...state.settings, ...docSnap.data() };
+            localStorage.setItem("dl_settings", JSON.stringify(state.settings));
+            applySettingsUI();
+          }
+          badge.textContent = "● Live Google Sync";
+        });
+
+        onSnapshot(collection(db, "products"), (querySnap) => {
+          const list = [];
+          querySnap.forEach((d) => list.push(d.data()));
+          state.products = list;
+          localStorage.setItem("dl_products", JSON.stringify(list));
+          renderAllStorefront();
+          renderAdminProducts();
+        });
+
+        onSnapshot(collection(db, "offers"), (querySnap) => {
+          const list = [];
+          querySnap.forEach((d) => list.push(d.data()));
+          state.offers = list;
+          localStorage.setItem("dl_offers", JSON.stringify(list));
+          renderOffers();
+          renderAdminOffers();
+        });
+
+        onSnapshot(collection(db, "orders"), (querySnap) => {
+          const list = [];
+          querySnap.forEach((d) => list.push(d.data()));
+          list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+          state.orders = list;
+          localStorage.setItem("dl_orders", JSON.stringify(list));
+          document.getElementById("adminOrderBadge").textContent = list.length;
+          renderAdminOrders();
+        });
+      } catch (err) {
+        console.error(err);
+        badge.textContent = "● Local Cache Mode";
+      }
+    }
+
+    function applySettingsUI() {
+      const s = state.settings;
+      const cleanPhone = (s.phone || "919830000000").replace(/\D/g, "");
+      const displayPhone = cleanPhone.startsWith("91") && cleanPhone.length === 12
+        ? `+91 ${cleanPhone.slice(2, 7)} ${cleanPhone.slice(7)}`
+        : `+${cleanPhone}`;
+
+      document.getElementById("topPhoneLink").href = `tel:+${cleanPhone}`;
+      document.getElementById("topPhoneLink").textContent = `📞 ${displayPhone}`;
+      document.getElementById("callStoreBtn").href = `tel:+${cleanPhone}`;
+      document.getElementById("waStoreBtn").href = `https://wa.me/${cleanPhone}`;
+      document.getElementById("storeAddressText").textContent = s.address || "College Street, Kolkata, West Bengal 700073";
+
+      const dawnsTargets = ["dawnsLogoBox", "homeDawnsLogo", "previewDawnsLogo"];
+      dawnsTargets.forEach(id => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.innerHTML = s.dawnsLogo ? `<img src="${s.dawnsLogo}" class="w-full h-full object-contain bg-white" />` : "DL";
+      });
+
+      const sailorTargets = ["sailorLogoMini", "homeSailorLogo", "previewSailorLogo"];
+      sailorTargets.forEach((id, idx) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.innerHTML = s.sailorLogo ? `<img src="${s.sailorLogo}" class="w-full h-full object-contain bg-white" />` : (idx === 0 ? "S" : "SAILOR");
+      });
+
+      document.getElementById("setPhone").value = cleanPhone;
+      document.getElementById("setAddress").value = s.address || "";
+    }
+
+    function productCardHTML(p) {
+      const isSailor = p.brand === "SAILOR";
+      const sizes = (p.sizes && p.sizes.length) ? p.sizes : ["UK 7", "UK 8", "UK 9"];
+      const colors = (p.colors && p.colors.length) ? p.colors : ["Black"];
+      return `
+        <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-xs flex flex-col">
+          <div class="h-44 bg-stone-100 relative flex items-center justify-center overflow-hidden">
+            ${p.image
+              ? `<img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" />`
+              : `<div class="text-center p-4"><div class="text-3xl">👟</div><div class="text-[11px] font-bold text-stone-400 mt-1">${p.brand}</div></div>`}
+            <span class="absolute top-2.5 left-2.5 text-[10px] font-extrabold px-2.5 py-1 rounded-full ${isSailor ? "bg-sky-600 text-white" : "bg-stone-900 text-amber-400"}">
+              ${p.brand}
+            </span>
+            ${p.upcoming ? `<span class="absolute top-2.5 right-2.5 text-[10px] font-extrabold px-2.5 py-1 rounded-full bg-amber-400 text-stone-950">Upcoming</span>` : ""}
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between space-y-3">
+            <div>
+              <div class="text-[11px] text-stone-400 font-semibold">${p.category}</div>
+              <h3 class="font-extrabold text-sm text-stone-900 mt-0.5">${p.name}</h3>
+              <div class="flex items-baseline gap-2 mt-1">
+                <span class="font-extrabold text-base text-stone-900">₹${p.price}</span>
+                ${p.mrp && p.mrp > p.price ? `<span class="text-xs text-stone-400 line-through">₹${p.mrp}</span>` : ""}
+              </div>
+            </div>
+
+            <div class="space-y-2">
+              <div class="grid grid-cols-2 gap-1.5">
+                <select id="sel-size-${p.id}" class="px-2.5 py-1.5 rounded-lg border border-stone-300 text-xs font-semibold bg-stone-50">
+                  ${sizes.map(sz => `<option value="${sz}">${sz}</option>`).join("")}
+                </select>
+                <select id="sel-col-${p.id}" class="px-2.5 py-1.5 rounded-lg border border-stone-300 text-xs font-semibold bg-stone-50">
+                  ${colors.map(c => `<option value="${c}">${c}</option>`).join("")}
+                </select>
+              </div>
+              ${p.upcoming
+                ? `<button onclick="notifyUpcoming('${p.name.replace(/'/g, "\\'")}')" class="w-full py-2.5 rounded-xl bg-sky-600 text-white font-bold text-xs">Notify on WhatsApp</button>`
+                : `<button onclick="addToCart('${p.id}')" class="w-full py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white font-bold text-xs active:scale-95 transition">+ Add to Bag</button>`}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAllStorefront() {
+      const liveItems = state.products.filter(p => !p.upcoming);
+      const upcomingItems = state.products.filter(p => p.upcoming);
+      document.getElementById("featuredGrid").innerHTML = liveItems.slice(0, 6).map(productCardHTML).join("") || `<p class="text-xs text-stone-500">No products available yet.</p>`;
+      document.getElementById("upcomingGrid").innerHTML = upcomingItems.map(productCardHTML).join("") || `<p class="text-xs text-stone-500">No upcoming releases listed right now.</p>`;
+      renderShop();
+      renderOffers();
+    }
+
+    window.renderShop = function () {
+      const q = (document.getElementById("searchInput").value || "").toLowerCase();
+      const brand = document.getElementById("brandFilter").value;
+      const cat = document.getElementById("catFilter").value;
+      const filtered = state.products.filter(p => {
+        if (p.upcoming) return false;
+        if (brand !== "ALL" && p.brand !== brand) return false;
+        if (cat !== "ALL" && p.category !== cat) return false;
+        if (q && !`${p.name} ${p.brand} ${p.category}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      document.getElementById("shopGrid").innerHTML = filtered.map(productCardHTML).join("") || `<p class="text-xs text-stone-500 col-span-full py-8 text-center">No matching footwear found.</p>`;
+    };
+
+    function renderOffers() {
+      document.getElementById("offersGrid").innerHTML = state.offers.map(o => `
+        <div class="bg-white p-4 rounded-2xl border border-dashed border-amber-500 flex items-center justify-between gap-3">
+          <div>
+            <span class="inline-block bg-amber-100 text-amber-900 font-mono font-extrabold text-xs px-2.5 py-1 rounded-lg">${o.code}</span>
+            <p class="text-xs font-semibold text-stone-700 mt-1.5">${o.desc || `${o.percent}% OFF`}</p>
+          </div>
+          <button onclick="navigator.clipboard?.writeText('${o.code}'); showToast('Copied code: ${o.code}')" class="px-3 py-2 rounded-xl bg-stone-900 text-white text-xs font-bold shrink-0">Copy</button>
+        </div>
+      `).join("") || `<p class="text-xs text-stone-500">No active promo codes.</p>`;
+    }
+
+    window.switchTab = function (tab) {
+      document.querySelectorAll(".tab-view").forEach(el => el.classList.add("hidden"));
+      document.getElementById(`tab-${tab}`).classList.remove("hidden");
+      document.querySelectorAll(".nav-btn").forEach(btn => {
+        const active = btn.dataset.tab === tab;
+        btn.className = `nav-btn px-3.5 py-1.5 rounded-full shrink-0 ${active ? "bg-stone-900 text-white" : "bg-stone-100 text-stone-700"}`;
+      });
+    };
+
+    window.filterByBrand = function (brand) {
+      document.getElementById("brandFilter").value = brand;
+      switchTab("shop");
+      renderShop();
+    };
+
+    window.notifyUpcoming = function (name) {
+      const phone = (state.settings.phone || "919830000000").replace(/\D/g, "");
+      const text = encodeURIComponent(`Hi Dawn's Legacy! Please notify me when "${name}" is available.`);
+      window.open(`https://wa.me/${phone}?text=${text}`, "_blank");
+    };
+
+    // CART & CHECKOUT
+    function updateCartBadge() {
+      const count = state.cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById("cartCount").textContent = count;
+      localStorage.setItem("dl_cart", JSON.stringify(state.cart));
+    }
+
+    window.addToCart = function (prodId) {
+      const p = state.products.find(x => x.id === prodId);
+      if (!p) return;
+      const size = document.getElementById(`sel-size-${prodId}`)?.value || "UK 8";
+      const color = document.getElementById(`sel-col-${prodId}`)?.value || "Black";
+      const key = `${prodId}_${size}_${color}`;
+      const existing = state.cart.find(i => i.key === key);
+      if (existing) existing.qty += 1;
+      else state.cart.push({ key, id: p.id, name: p.name, brand: p.brand, price: Number(p.price), size, color, qty: 1 });
+      updateCartBadge();
+      showToast(`Added ${p.name} (${size}) to bag`);
+    };
+
+    window.openCart = function () {
+      renderCart();
+      document.getElementById("cartDrawer").classList.remove("hidden");
+    };
+    window.closeCart = function () {
+      document.getElementById("cartDrawer").classList.add("hidden");
+    };
+
+    window.changeQty = function (key, delta) {
+      const idx = state.cart.findIndex(i => i.key === key);
+      if (idx === -1) return;
+      state.cart[idx].qty += delta;
+      if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
+      updateCartBadge();
+      renderCart();
+    };
+
+    window.applyPromo = function () {
+      const code = (document.getElementById("promoInput").value || "").trim().toUpperCase();
+      const found = state.offers.find(o => o.code.toUpperCase() === code);
+      const msg = document.getElementById("promoMsg");
+      if (found) {
+        state.appliedPromo = found;
+        msg.textContent = `✓ Applied ${found.code} (${found.percent}% OFF)`;
+        msg.className = "text-[11px] font-semibold text-emerald-700";
+        msg.classList.remove("hidden");
+      } else {
+        state.appliedPromo = null;
+        msg.textContent = "Invalid promo code";
+        msg.className = "text-[11px] font-semibold text-rose-600";
+        msg.classList.remove("hidden");
+      }
+      renderCart();
+    };
+
+    function renderCart() {
+      const list = document.getElementById("cartItemsList");
+      if (!state.cart.length) {
+        list.innerHTML = `<div class="text-center py-12 text-xs text-stone-400">Your shopping bag is empty.</div>`;
+        document.getElementById("bagSubtotal").textContent = "₹0";
+        document.getElementById("bagDiscount").textContent = "-₹0";
+        document.getElementById("bagTotal").textContent = "₹0";
+        return;
+      }
+      list.innerHTML = state.cart.map(item => `
+        <div class="p-3 rounded-xl border border-stone-200 flex items-center justify-between gap-2">
+          <div class="min-w-0">
+            <div class="text-[10px] font-bold text-stone-400">${item.brand}</div>
+            <div class="font-bold text-xs text-stone-900 truncate">${item.name}</div>
+            <div class="text-[11px] text-stone-500">Size: ${item.size} • Color: ${item.color}</div>
+            <div class="font-extrabold text-xs mt-1">₹${item.price * item.qty}</div>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="changeQty('${item.key}', -1)" class="w-7 h-7 rounded-lg bg-stone-100 font-bold text-xs">-</button>
+            <span class="text-xs font-bold w-5 text-center">${item.qty}</span>
+            <button onclick="changeQty('${item.key}', 1)" class="w-7 h-7 rounded-lg bg-stone-900 text-white font-bold text-xs">+</button>
+          </div>
+        </div>
+      `).join("");
+
+      const subtotal = state.cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const discount = state.appliedPromo ? Math.round((subtotal * Number(state.appliedPromo.percent)) / 100) : 0;
+      const total = Math.max(0, subtotal - discount);
+      document.getElementById("bagSubtotal").textContent = `₹${subtotal}`;
+      document.getElementById("bagDiscount").textContent = `-₹${discount}`;
+      document.getElementById("bagTotal").textContent = `₹${total}`;
+    }
+
+    window.placeOrder = async function () {
+      if (!state.cart.length) return showToast("Your bag is empty");
+      const customerName = document.getElementById("custName").value.trim();
+      const phone = document.getElementById("custPhone").value.trim();
+      const address = document.getElementById("custAddress").value.trim();
+      if (!customerName || !phone || !address) return showToast("Please fill Name, Mobile & Address");
+
+      const subtotal = state.cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const discount = state.appliedPromo ? Math.round((subtotal * Number(state.appliedPromo.percent)) / 100) : 0;
+      const total = Math.max(0, subtotal - discount);
+      const orderId = "DL-" + Math.floor(100000 + Math.random() * 900000);
+
+      const orderObj = {
+        orderId,
+        customerName,
+        phone,
+        address,
+        items: state.cart,
+        subtotal,
+        discount,
+        total,
+        status: "Confirmed",
+        createdAt: Date.now()
+      };
+
+      try {
+        await setDoc(doc(db, "orders", orderId), orderObj);
+      } catch (e) {
+        state.orders.unshift(orderObj);
+        localStorage.setItem("dl_orders", JSON.stringify(state.orders));
+      }
+
+      const storePhone = (state.settings.phone || "919830000000").replace(/\D/g, "");
+      const summaryLines = state.cart.map(i => `• ${i.name} (${i.size}, ${i.color}) x${i.qty} = ₹${i.price * i.qty}`).join("\n");
+      const waText = encodeURIComponent(`*New Order — Dawn's Legacy*\nOrder ID: *${orderId}*\nName: ${customerName}\nPhone: ${phone}\nAddress: ${address}\n\n*Items:*\n${summaryLines}\n\n*Total: ₹${total}*`);
+
+      state.cart = [];
+      state.appliedPromo = null;
+      updateCartBadge();
+      closeCart();
+      document.getElementById("trackInput").value = orderId;
+      switchTab("track");
+      trackOrder();
+      showToast(`Order ${orderId} placed!`);
+      window.open(`https://wa.me/${storePhone}?text=${waText}`, "_blank");
+    };
+
+    window.trackOrder = function () {
+      const q = (document.getElementById("trackInput").value || "").trim().toLowerCase();
+      const box = document.getElementById("trackResult");
+      if (!q) return;
+      const matches = state.orders.filter(o => o.orderId.toLowerCase() === q || (o.phone && o.phone.replace(/\D/g, "").endsWith(q.replace(/\D/g, ""))));
+      if (!matches.length) {
+        box.innerHTML = `<div class="bg-white p-4 rounded-2xl border border-stone-200 text-xs text-stone-500">No order found for "${q}".</div>`;
+        return;
+      }
+      box.innerHTML = matches.map(o => `
+        <div class="bg-white p-4 rounded-2xl border border-stone-200 space-y-2 text-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-mono font-extrabold text-sm">${o.orderId}</span>
+            <span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-900 font-extrabold">${o.status}</span>
+          </div>
+          <div class="text-stone-600">Customer: <strong>${o.customerName}</strong> • ${o.address}</div>
+          <div class="border-t border-stone-100 pt-2 space-y-1">
+            ${(o.items || []).map(i => `<div>• ${i.name} (${i.size}, ${i.color}) × ${i.qty}</div>`).join("")}
+          </div>
+          <div class="font-extrabold text-sm pt-1">Total: ₹${o.total}</div>
+        </div>
+      `).join("");
+    };
+
+    // ADMIN CONSOLE
+    window.openAdminGate = function () {
+      document.getElementById("adminPassInput").value = "";
+      document.getElementById("adminGateModal").classList.remove("hidden");
+    };
+    window.closeAdminGate = function () {
+      document.getElementById("adminGateModal").classList.add("hidden");
+    };
+    window.unlockAdmin = function () {
+      if (document.getElementById("adminPassInput").value === "Dawn co") {
+        closeAdminGate();
+        document.getElementById("adminModal").classList.remove("hidden");
+        renderSizeChips();
+        renderColorChips();
+        renderAdminProducts();
+        renderAdminOrders();
+        renderAdminOffers();
+      } else {
+        showToast("Incorrect password");
+      }
+    };
+    window.closeAdmin = function () {
+      document.getElementById("adminModal").classList.add("hidden");
+    };
+
+    window.switchAdminTab = function (tab) {
+      document.querySelectorAll(".admin-pane").forEach(el => el.classList.add("hidden"));
+      document.getElementById(`atab-${tab}`).classList.remove("hidden");
+      document.querySelectorAll(".admin-tab-btn").forEach(b => {
+        const active = b.dataset.atab === tab;
+        b.className = `admin-tab-btn px-3 py-1.5 rounded-lg shrink-0 ${active ? "bg-stone-900 text-white" : "bg-stone-100 text-stone-700"}`;
+      });
+    };
+
+    function renderSizeChips() {
+      document.getElementById("sizeChips").innerHTML = state.tempSizes.map((s, idx) => `
+        <span class="inline-flex items-center gap-1 bg-stone-200 text-stone-900 px-2.5 py-1 rounded-lg text-xs font-bold">
+          ${s} <button type="button" onclick="removeSizeChip(${idx})" class="text-rose-600 font-extrabold ml-1">×</button>
+        </span>
+      `).join("");
+    }
+    window.addSizeChip = function () {
+      const val = document.getElementById("newSizeInput").value.trim();
+      if (val && !state.tempSizes.includes(val)) {
+        state.tempSizes.push(val);
+        document.getElementById("newSizeInput").value = "";
+        renderSizeChips();
+      }
+    };
+    window.removeSizeChip = function (idx) {
+      state.tempSizes.splice(idx, 1);
+      renderSizeChips();
+    };
+
+    function renderColorChips() {
+      document.getElementById("colorChips").innerHTML = state.tempColors.map((c, idx) => `
+        <span class="inline-flex items-center gap-1 bg-sky-100 text-sky-950 px-2.5 py-1 rounded-lg text-xs font-bold">
+          ${c} <button type="button" onclick="removeColorChip(${idx})" class="text-rose-600 font-extrabold ml-1">×</button>
+        </span>
+      `).join("");
+    }
+    window.addColorChip = function () {
+      const val = document.getElementById("newColorInput").value.trim();
+      if (val && !state.tempColors.includes(val)) {
+        state.tempColors.push(val);
+        document.getElementById("newColorInput").value = "";
+        renderColorChips();
+      }
+    };
+    window.removeColorChip = function (idx) {
+      state.tempColors.splice(idx, 1);
+      renderColorChips();
+    };
+
+    window.handleProductImage = async function (e) {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      document.getElementById("pImgStatus").textContent = "Compressing...";
+      state.tempImage = await compressImage(file, 520, 0.76, false);
+      document.getElementById("pImgStatus").textContent = "✓ Image ready";
+    };
+
+    window.saveProduct = async function () {
+      const name = document.getElementById("pName").value.trim();
+      const price = Number(document.getElementById("pPrice").value);
+      if (!name || !price) return showToast("Enter product name and price");
+
+      const editId = document.getElementById("editProdId").value;
+      const existing = editId ? state.products.find(p => p.id === editId) : null;
+      const id = editId || ("p_" + Date.now());
+
+      const prod = {
+        id,
+        name,
+        brand: document.getElementById("pBrand").value,
+        category: document.getElementById("pCategory").value,
+        price,
+        mrp: Number(document.getElementById("pMrp").value) || 0,
+        sizes: [...state.tempSizes],
+        colors: [...state.tempColors],
+        upcoming: document.getElementById("pUpcoming").checked,
+        image: state.tempImage || (existing ? existing.image : "")
+      };
+
+      await setDoc(doc(db, "products", id), prod);
+      resetProductForm();
+      showToast("Saved & synced live!");
+    };
+
+    window.editProduct = function (id) {
+      const p = state.products.find(x => x.id === id);
+      if (!p) return;
+      document.getElementById("prodFormTitle").textContent = "Edit Footwear";
+      document.getElementById("cancelEditBtn").classList.remove("hidden");
+      document.getElementById("editProdId").value = p.id;
+      document.getElementById("pName").value = p.name;
+      document.getElementById("pBrand").value = p.brand;
+      document.getElementById("pCategory").value = p.category;
+      document.getElementById("pPrice").value = p.price;
+      document.getElementById("pMrp").value = p.mrp || "";
+      document.getElementById("pUpcoming").checked = !!p.upcoming;
+      state.tempSizes = [...(p.sizes || ["UK 7", "UK 8", "UK 9"])];
+      state.tempColors = [...(p.colors || ["Black"])];
+      state.tempImage = "";
+      document.getElementById("pImgStatus").textContent = p.image ? "Keeping current image" : "No image";
+      renderSizeChips();
+      renderColorChips();
+    };
+
+    window.resetProductForm = function () {
+      document.getElementById("prodFormTitle").textContent = "Add New Footwear";
+      document.getElementById("cancelEditBtn").classList.add("hidden");
+      document.getElementById("editProdId").value = "";
+      document.getElementById("pName").value = "";
+      document.getElementById("pPrice").value = "";
+      document.getElementById("pMrp").value = "";
+      document.getElementById("pUpcoming").checked = false;
+      state.tempSizes = ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10"];
+      state.tempColors = ["Black", "Brown"];
+      state.tempImage = "";
+      document.getElementById("pImgStatus").textContent = "No new image selected";
+      renderSizeChips();
+      renderColorChips();
+    };
+
+    window.deleteProduct = async function (id) {
+      await deleteDoc(doc(db, "products", id));
+      showToast("Product removed");
+    };
+
+    function renderAdminProducts() {
+      document.getElementById("adminProductList").innerHTML = state.products.map(p => `
+        <div class="bg-white p-3 rounded-xl border border-stone-200 flex items-center justify-between gap-3 text-xs">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-12 h-12 rounded-lg bg-stone-100 overflow-hidden shrink-0 flex items-center justify-center">
+              ${p.image ? `<img src="${p.image}" class="w-full h-full object-cover" />` : "👟"}
+            </div>
+            <div class="min-w-0">
+              <div class="font-extrabold truncate">${p.name} <span class="text-stone-400">(${p.brand})</span></div>
+              <div class="text-stone-500">₹${p.price} • Sizes: ${(p.sizes || []).join(", ")}</div>
+            </div>
+          </div>
+          <div class="flex gap-1.5 shrink-0">
+            <button onclick="editProduct('${p.id}')" class="px-2.5 py-1.5 rounded-lg bg-stone-100 font-bold">Edit</button>
+            <button onclick="deleteProduct('${p.id}')" class="px-2.5 py-1.5 rounded-lg bg-rose-50 text-rose-600 font-bold">Delete</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderAdminOrders() {
+      document.getElementById("adminOrdersList").innerHTML = state.orders.map(o => `
+        <div class="bg-white p-4 rounded-2xl border border-stone-200 space-y-2 text-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="font-mono font-extrabold text-sm">${o.orderId}</span>
+              <span class="text-stone-500 ml-2">${o.customerName} (${o.phone})</span>
+            </div>
+            <select onchange="updateOrderStatus('${o.orderId}', this.value)" class="px-2.5 py-1.5 rounded-lg border border-stone-300 font-bold bg-stone-50">
+              ${["Confirmed", "Packed", "Dispatched", "Delivered", "Cancelled"].map(st => `<option value="${st}" ${o.status === st ? "selected" : ""}>${st}</option>`).join("")}
+            </select>
+          </div>
+          <div class="text-stone-600">📍 ${o.address}</div>
+          <div class="bg-stone-50 p-2.5 rounded-xl space-y-1">
+            ${(o.items || []).map(i => `<div>• ${i.name} — <strong>${i.size}</strong>, ${i.color} × ${i.qty} (₹${i.price * i.qty})</div>`).join("")}
+          </div>
+          <div class="flex items-center justify-between pt-1">
+            <span class="font-extrabold text-sm">Total: ₹${o.total}</span>
+            <button onclick="deleteOrder('${o.orderId}')" class="text-rose-600 font-bold">Delete Order</button>
+          </div>
+        </div>
+      `).join("") || `<p class="text-xs text-stone-500">No orders placed yet.</p>`;
+    }
+
+    window.updateOrderStatus = async function (orderId, status) {
+      const ord = state.orders.find(o => o.orderId === orderId);
+      if (!ord) return;
+      ord.status = status;
+      await setDoc(doc(db, "orders", orderId), ord);
+      showToast(`Order ${orderId} → ${status}`);
+    };
+
+    window.deleteOrder = async function (orderId) {
+      await deleteDoc(doc(db, "orders", orderId));
+      showToast("Order deleted");
+    };
+
+    window.saveOffer = async function () {
+      const code = document.getElementById("oCode").value.trim().toUpperCase();
+      const percent = Number(document.getElementById("oPercent").value);
+      const desc = document.getElementById("oDesc").value.trim();
+      if (!code || !percent) return showToast("Enter promo code & discount %");
+      const id = "off_" + Date.now();
+      await setDoc(doc(db, "offers", id), { id, code, percent, desc: desc || `${percent}% OFF` });
+      document.getElementById("oCode").value = "";
+      document.getElementById("oPercent").value = "";
+      document.getElementById("oDesc").value = "";
+      showToast("Promo offer synced live!");
+    };
+
+    window.deleteOffer = async function (id) {
+      await deleteDoc(doc(db, "offers", id));
+      showToast("Offer removed");
+    };
+
+    function renderAdminOffers() {
+      document.getElementById("adminOffersList").innerHTML = state.offers.map(o => `
+        <div class="bg-white p-3 rounded-xl border border-stone-200 flex items-center justify-between text-xs">
+          <div><span class="font-mono font-extrabold">${o.code}</span> — ${o.percent}% OFF (${o.desc})</div>
+          <button onclick="deleteOffer('${o.id}')" class="text-rose-600 font-bold">Delete</button>
+        </div>
+      `).join("");
+    }
+
+    window.handleLogoUpload = async function (e, brandKey) {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const dataUrl = await compressImage(file, 260, 0.85, true);
+      if (brandKey === "dawns") state.settings.dawnsLogo = dataUrl;
+      else state.settings.sailorLogo = dataUrl;
+      applySettingsUI();
+      showToast("Logo loaded — tap Save Store Settings");
+    };
+
+    window.saveSettings = async function () {
+      state.settings.phone = document.getElementById("setPhone").value.trim() || "919830000000";
+      state.settings.address = document.getElementById("setAddress").value.trim() || "College Street, Kolkata";
+      await setDoc(doc(db, "settings", "main"), { ...state.settings, initialized: true });
+      applySettingsUI();
+      showToast("Store settings saved to cloud!");
+    };
+
+    // Initial boot
+    applySettingsUI();
+    renderAllStorefront();
+    updateCartBadge();
+    initFirestoreSync();
+  </script>
+</body>
+</html>
